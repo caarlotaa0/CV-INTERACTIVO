@@ -1,0 +1,186 @@
+
+.contenidoIndex a.index { 
+  background: linear-gradient(#f5fad8,#e3f482);
+  position: relative; 
+  top: 1px; z-index: 2;
+  color: #a41b50
+} 
+
+.info {  
+  width: 90%;
+  height: 83vh;
+  margin: 0 auto;
+  padding: 30px;
+
+  border: 1px solid #bece65;
+  border-top: none;
+
+
+  background-color: #e3f482;
+
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* SECCIONES INTERIORES (wireframe visual) */
+.info section {
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  position: relative;
+
+  height: 70vh; 
+  padding: 18px;
+  margin-bottom: 25px;
+  border-radius: 6px;
+
+  font-size: 10vw; 
+  font-weight: 800;
+  letter-spacing: -9px; 
+  line-height: 1;
+  color: #a41b50;
+}
+
+
+.menu-hamburguesa {
+  display: none;
+  margin-left: 5%;
+  margin-top: 5%;
+
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.menu-hamburguesa span {
+  display: block;
+  height: 3px;
+  background-color: #a41b50; 
+  border-radius: 2px;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: -250px;
+  width: 250px;
+  height: 100%;
+  background-color: #a41b50;
+  display: flex;
+  flex-direction: column;
+  padding-top: 60px;
+  transition: right 0.3s ease;
+  z-index: 1000;
+}
+
+.sidebar a {
+  color: #bece65;
+  font-weight: 800;
+
+  text-decoration: none;
+  font-size: 1.2rem;
+  padding: 15px 20px;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.sidebar a:hover {
+  background-color: rgba(255,255,255,0.1);
+}
+
+
+.sticker{
+  position: absolute;
+  height: auto;
+  cursor: grab;
+}
+
+.sticker01{
+  top: 20%; 
+  left: 10%;
+  width: 18vw;
+  transform: rotate(-10deg);
+}
+
+.sticker02{
+  top: 55%; 
+  left: 80%;
+  width: 10vw;
+  transform: rotate(30deg);
+}
+
+.sticker03{
+  top: 53%; 
+  left: 32%;
+  width: 6vw;
+  transform: rotate(-20deg);
+}
+
+.footer {
+  padding: 20px;
+  text-align: center;
+  color: #555;
+}
+
+
+
+
+/* Stickers para pantallas grandes y medianas */
+@media (max-width: 1115px) {
+  .sticker01 {
+    top: 20%;
+    left: 13%;
+    width: 24vw;
+  }
+
+  .sticker02 {
+    top: 50%;
+    left: 70%;
+    width: 14vw;
+  }
+
+  .sticker03 {
+    top: 50%;
+    left: 30%;
+    width: 7vw;
+  }
+}
+
+/* Ajustes para pantallas pequeñas */
+@media (max-width: 768px) {
+
+  .info section {
+    font-size: 11vw;
+    letter-spacing: -6px;
+  }
+
+  .sticker01,
+  .sticker02,
+  .sticker03,
+  .contenidoIndex {
+    display: none;
+  }
+
+  .menu-hamburguesa {
+    display: flex;
+  }
+
+  .contenidoIndex {
+    display: none;
+  }
+}
+
+/* Ajustes para pantallas más pequeñas */
+@media (max-width: 600px) {
+  .info section {
+    font-size: 12vw;
+    letter-spacing: -6px;
+  }
+}
+
+/* Ajustes para pantallas muy pequeñas */
+@media (max-width: 374px) {
+  .info section {
+    letter-spacing: -4px;
+  }
+}

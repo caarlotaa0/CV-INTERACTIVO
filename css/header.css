@@ -1,0 +1,79 @@
+@font-face {
+  font-family: 'MiFuente';
+  src: url('../fonts/Drowner-Free.otf') format('opentype');
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Helvetica, 'MiFuente', Arial, sans-serif;
+}
+
+body {
+  background-color: #f2f2f2;
+}
+
+/* CONTENEDOR PRINCIPAL DE LA CARPETA */
+.header {
+  width: 90%;
+  margin: 60px auto 0;
+  position: relative;
+
+  font-weight: 900;
+  font-size: 14px;
+  color: #a41b4f; 
+
+  background-color: #e3f482;
+
+  border: 1px solid #bece65;
+  border-bottom: none;
+  border-radius: 6px 6px 0 0;
+}
+
+/* CONTENEDOR DE PESTAÑAS */
+.contenidoIndex {
+  position: absolute;
+  top: -35px;
+  left: 25px;
+  display: flex;  
+}
+
+/* PESTAÑAS GENERALES */
+.contenidoIndex a {
+  font-family: Helvetica;
+
+  display: block;
+  padding: 12px 22px;
+  position: relative;
+  z-index: 1;
+  width: 150px;
+  text-align: center;
+  text-decoration: none;
+
+  background: #e3f482 ;
+
+  border: 1px solid #bece65;
+  border-bottom: none;
+
+  border-top-left-radius: 22px;
+  border-top-right-radius: 22px;
+
+  margin-left: -20px;
+
+  color: #a41b5082;
+}
+
+/* EFECTO HOVER (solo un leve movimiento) */
+.contenidoIndex a:hover {
+  top: -2px;
+  color: #a41b50;
+}
+
+
+/* FOOTER */
+.footer {
+  padding: 20px;
+  text-align: center;
+  color: #555;
+}

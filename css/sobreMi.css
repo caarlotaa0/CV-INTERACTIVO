@@ -1,0 +1,260 @@
+.contenidoIndex a.sobreMi {
+  background: linear-gradient(#f5fad8,#e3f482);
+  position: relative; 
+  top: 1px; 
+  z-index: 2;
+  color: #a41b50;
+}
+
+.info {
+  width: 90%;
+  height: auto;
+  margin: 0 auto;
+  padding: 30px;
+
+  border: 1px solid #bece65;
+  border-top: none;
+
+  background-color: #e3f482;
+
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+}
+
+
+.menu-hamburguesa {
+  display: none;
+  margin-left: 5%;
+  margin-top: 5%;
+
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.menu-hamburguesa span {
+  display: block;
+  height: 3px;
+  background-color: #a41b50; 
+  border-radius: 2px;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: -250px;
+  width: 250px;
+  height: 100%;
+  background-color: #a41b50;
+  display: flex;
+  flex-direction: column;
+  padding-top: 60px;
+  transition: right 0.3s ease;
+  z-index: 1000;
+}
+
+.sidebar a {
+  color: #bece65;
+  font-weight: 800;
+
+  text-decoration: none;
+  font-size: 1.2rem;
+  padding: 15px 20px;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.sidebar a:hover {
+  background-color: rgba(255,255,255,0.1);
+}
+
+
+
+.hoja {
+  background: rgb(255, 255, 249);
+  padding: 40px;
+
+  width: 95%;
+  height: auto;
+  margin: 0 auto;
+
+  border-radius: 4px;
+
+  box-shadow: 
+    0 10px 25px rgba(0, 0, 0, 0.15),
+    0 0 0 1px rgba(0,0,0,0.05);
+
+  position: relative;
+  transform: rotate(-1deg);
+}
+
+.hoja::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgb(255, 255, 239);
+  transform: rotate(-2deg);
+  z-index: -1;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+
+
+.hojaColumnas {
+  display: flex;
+  justify-content: space-between; 
+  align-items: flex-start;
+  height: 100%; 
+  gap: 40px; 
+}
+
+.hojaColumnas section {
+  width: 48%; 
+}
+
+.fotoDNI{
+  position: relative;
+  height: auto;
+  cursor: grab;
+  left: 0%;
+  width: 19vw;
+
+  margin-right: 5%;
+}
+
+.fotoContacto{
+  margin-top: 5%;
+  display: flex;
+  color:#777777;
+}
+
+
+
+.hojaColumnas section h2 {
+  font-family: MiFuente;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+  font-size: 30px;
+  font-weight: 100;
+}
+
+.hojaColumnas section h3 {
+  font-family: MiFuente;
+  border-bottom: 2px solid #000000;         
+  display: inline-block; 
+  letter-spacing: 2px;
+  margin-top: 8px;
+  font-size: 16px;
+}
+
+.hojaColumnas section p {
+  margin-top: 6px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+
+
+.habilidadesT{
+  border-bottom: 2px solid #000000;         
+  display: inline-block; 
+}
+
+.infoExtra {
+  display: block;
+  color: #777777;
+  margin-top: 5px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+
+.columnaHabilidades {
+  display: flex;
+}
+
+.columnaL, .columnaR {
+  width: 48%;
+}
+
+.columnaL h3, .columnaR h3 {
+  font-family: MiFuente;
+  border-bottom: 2px solid #000000;
+  display: inline-block;
+  letter-spacing: 2px;
+  margin-top: 8px;
+  font-size: 16px;
+}
+
+.columnaL  .columna .infoExtra {
+  color: #777777;
+  margin-top: 5px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.infoExtra{
+  color: #777777;
+  margin-top: 5px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+
+.footer {
+  padding: 20px;
+  text-align: center;
+  color: #555;
+}
+
+@media (max-width: 1115px) {
+  
+  .hojaColumnas{
+    display: block;
+  }
+
+  .hojaColumnas section{
+    width: 100%;
+  }
+
+  .fotoDNI{
+    width: 36vw;
+  }
+
+  .habilidadesT{
+    margin-top: 5%;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .contenidoIndex {
+    display: none;
+  }
+
+  .menu-hamburguesa {
+    display: flex;
+  }
+
+  .contenidoIndex {
+    display: none;
+  }
+
+  .infoExtra{
+    font-size: 15px;
+  }
+
+  .hojaColumnas section h3{
+    font-size: 19px;
+  }
+}
+
+@media (max-width: 600px) {
+  .fotoContacto{
+    display: block;
+  }
+
+  .columnaHabilidades{
+    display: block;
+  }
+}
